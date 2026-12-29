@@ -1,0 +1,21 @@
+{
+  "name": "pour",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small TypeScript framework for reactive interfaces.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./core": "./src/core.ts",
+    "./diagnostics": "./src/diagnostics.ts",
+    "./testing": "./src/testing.ts"
+  },
+  "scripts": {
+    "build": "bun docs/build.ts",
+    "check": "tsc --noEmit && bun test && bun run build && bun tools/build-checks.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.1.2"
+  }
+}
